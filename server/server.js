@@ -148,7 +148,7 @@ const mediaUpload = multer({
   storage: mediaStorage,
   fileFilter: mediaFileFilter,
   limits: {
-    fileSize: 100 * 1024 * 1024 // 100MB max for media files
+    fileSize: 500 * 1024 * 1024 // 500MB max for media files
   }
 });
 

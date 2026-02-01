@@ -55,7 +55,7 @@ server {
         proxy_cache_bypass $http_upgrade;
 
         # Augmenter la limite pour les uploads
-        client_max_body_size 50M;
+        client_max_body_size 500M;
     }
 }
 ```
@@ -134,7 +134,7 @@ server {
         proxy_set_header Connection 'upgrade';
         proxy_set_header Host $host;
         proxy_cache_bypass $http_upgrade;
-        client_max_body_size 50M;
+        client_max_body_size 500M;
     }
 }
 ```
