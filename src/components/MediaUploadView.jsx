@@ -69,8 +69,8 @@ const MediaUploadView = () => {
         toast.error(`Format non supporté: ${file.name}`);
         return false;
       }
-      if (file.size > 100 * 1024 * 1024) {
-        toast.error(`Fichier trop volumineux (max 100MB): ${file.name}`);
+      if (file.size > 500 * 1024 * 1024) {
+        toast.error(`Fichier trop volumineux (max 500MB): ${file.name}`);
         return false;
       }
       return true;
@@ -220,7 +220,7 @@ const MediaUploadView = () => {
           </p>
 
           <p className="text-xs md:text-sm text-gray-400">
-            Formats acceptés: JPG, PNG, GIF, WebP, HEIC, MP4, MOV, AVI, WebM, MKV (max 100MB)
+            Formats acceptés: JPG, PNG, GIF, WebP, HEIC, MP4, MOV, AVI, WebM, MKV (max 500MB)
           </p>
         </div>
 
